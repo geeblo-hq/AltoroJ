@@ -78,7 +78,7 @@ public class SurveyServlet extends HttpServlet {
 		}
 		else if (step.equals("done")){
 			content = "<h1>Thanks</h1>"+
-			"<div width=\"99%\"><p>Thanks for your entry.  We will contact you shortly at:<br /><br /> <b>" + request.getParameter("txtEmail") + "</b></p></div>";
+			"<div width=\"99%\"><p>Thanks for your entry.  We have recorded your submission and will contact you shortly.</p></div>";
 			previousStep="email";
 		}
 		else {
